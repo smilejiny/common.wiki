@@ -8,3 +8,15 @@ Mac os기준으로 brew를 이용하면 바로 설치 가능하다
 ```bash
 $ brew install jenv
 ```
+
+설치 되어있는 모든 버전의 자바를 확인하려면 /usr/libexc/java_home -V 을 입력해서 확인 가능하다.
+```bash
+$ /usr/libexc/java_home -V
+Matching Java Virtual Machines (6):
+    15.0.1 (x86_64) "Oracle Corporation" - "OpenJDK 15.0.1" Library/Java/JavaVirtualMachines/openjdk-15.0.1/Contents/Home
+    15.0.1 (x86_64) "Oracle Corporation" - "Java SE 15.0.1" /Library/Java/JavaVirtualMachines/jdk-15.0.1.jdk/Contents/Home
+    1.8.271.09 (x86_64) "Oracle Corporation" - "Java" /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
+    1.8.0_275 (x86_64) "Amazon" - "Amazon Corretto 8" Library/Java/JavaVirtualMachines/corretto-1.8.0_275/Contents/Home
+    1.8.0_275 (x86_64) "AdoptOpenJDK" - "AdoptOpenJDK 8" /Library/Java/JavaVirtualMachines/adoptopenjdk-8.jdk/Contents/Home
+    1.8.0_275 (x86_64) "UNDEFINED" - "Zulu 8.50.0.51" /Library/Java/JavaVirtualMachines/zulu-8.jdk/Contents/Home
+```
