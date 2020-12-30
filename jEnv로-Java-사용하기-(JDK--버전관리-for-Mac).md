@@ -32,3 +32,30 @@ jEnv초기화 하기
 $ echo 'export PATH="HOME/.jenv/bin:$PATH"'>> ~/.bash_profile
 $ echo 'eval "$(jenv init -)"' >> ~/.bash_profile
 ```
+변경된 설정을 반영하기 위해 source 명령어 입력 source ~/.bash_profile
+
+```bash
+$ source ~/.bash_profile
+jenv has been updated, process to refresh plugin links
+```
+
+jEnv사용하기
+jEnv에 사용할 자바버전들을 추가할예정 jenv add명령어를 사용하여 사용
+```bash
+$ jenv add /Library/Java/JavaVirtualMachines/adoptopenjdk-8.jdk/Contents/Home
+
+openjdk64-1.8.0.275 added
+1.8.0.275 added
+1.8 added
+```
+```bash
+$ jenv versions
+* system (set by /Users/.jenv/version)
+  1.8
+  1.8.0.275
+  openjdk64-1.8.0.275
+
+```
+
+jenv설정까지 완료~
+
