@@ -23,7 +23,9 @@ dependencies {
 
 ```
 3. 언어 설정
-> ko : 한글 , 영어는 기본(다운안받아도됨)
+> ko : 한글 ,  en : 영어   
+> 한글 설정, 다운로드 : 한글, 영어 둘다 인식가능   
+> 영어 설정, 다운로드 : 영어 인식    
 ```
 languageResult = recognitionManager.setActiveLanguageModel(languageList[0])!!
 recognitionManager.download()
@@ -46,3 +48,5 @@ strokeView.setOnStrokeListener(strokeEvent());
 ```
  recognitionManager.recognize()
 ```
+
+6. 
